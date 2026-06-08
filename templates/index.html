@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Object Detection</title>
+    <style>
+        body {
+            text-align: center;
+            background: #111;
+            color: white;
+            font-family: Arial;
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        img {
+            margin-top: 20px;
+            border: 3px solid #00ff00;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Real-Time AI Object Detection (YOLOv8)</h1>
+    <p>Detects: person, bottle, chair, phone, etc.</p>
+
+    <img src="{{ url_for('video') }}" width="900">
+</body>
+</html>
